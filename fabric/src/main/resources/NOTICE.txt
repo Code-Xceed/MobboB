@@ -1,0 +1,11 @@
+MobboB by CodeXceed
+Licensed under the MIT License. See LICENSE.txt.
+
+NOT AN OFFICIAL MINECRAFT MOD. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+Source repository: https://github.com/Code-Xceed/MobboB
+Issue tracker: https://github.com/Code-Xceed/MobboB/issues
+
+Icon — Original 24x24 Minecraft-style pixel-art logo created programmatically for MobboB under the MIT License (no AI generation and no official Minecraft or Mojang assets).
+Inspired by the Hikaru hamburger meme. The original video and all audio are excluded.
+Code, animation implementation and documentation were developed with generative AI assistance. No generative AI service is used during gameplay.

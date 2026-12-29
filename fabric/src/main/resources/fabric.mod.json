@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mobbob",
+  "name": "MobboB",
+  "version": "${version}",
+  "description": "Players, villagers, animals and mobs perform a shared dance animation. Press K to adjust settings.",
+  "authors": ["CodeXceed"],
+  "contact": {
+    "homepage": "${repo}",
+    "sources": "${repo}",
+    "issues": "${repo}/issues"
+  },
+  "license": "${license}",
+  "icon": "assets/mobbob/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.codex.bobbob.MobboB"] },
+  "mixins": ["mobbob.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "=${minecraft}",
+    "java": ">=${java}"
+  }
+}
